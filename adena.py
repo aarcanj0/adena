@@ -44,7 +44,9 @@ while True:
 
             subprocess.Popen([discord_path], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, creationflags=subprocess.CREATE_NO_WINDOW)
             
-            time.sleep(0.01)
+            time.sleep(0.5)
+        
+        time.sleep(0.1) 
             
     except KeyboardInterrupt:
         continue
